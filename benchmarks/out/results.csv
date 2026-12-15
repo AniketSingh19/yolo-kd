@@ -1,0 +1,7 @@
+arm,seed,teacher,loss,weight,split,map50_95,map50,train_min,kd_over_task,best_pt
+baseline,0,/home/ec2-user/aniket/work/yolov5/runs/train/v5m_custom2/weights/best.pt,cwd,0.0,val,0.50251,0.76860,14.3,,/home/ec2-user/aniket/work/yolo-kd/runs/detect/benchmarks/out/runs/baseline_s0/weights/best.pt
+kd_v5m,0,/home/ec2-user/aniket/work/yolov5/runs/train/v5m_custom2/weights/best.pt,cwd,2.0,val,0.50506,0.78631,21.1,0.070,/home/ec2-user/aniket/work/yolo-kd/runs/detect/benchmarks/out/runs/kd_v5m_s0/weights/best.pt
+baseline,1,/home/ec2-user/aniket/work/yolov5/runs/train/v5m_custom2/weights/best.pt,cwd,0.0,val,0.50353,0.78448,14.3,,/home/ec2-user/aniket/work/yolo-kd/runs/detect/benchmarks/out/runs/baseline_s1/weights/best.pt
+kd_v5m,1,/home/ec2-user/aniket/work/yolov5/runs/train/v5m_custom2/weights/best.pt,cwd,2.0,val,0.50994,0.78393,21.1,0.071,/home/ec2-user/aniket/work/yolo-kd/runs/detect/benchmarks/out/runs/kd_v5m_s1/weights/best.pt
+baseline,2,/home/ec2-user/aniket/work/yolov5/runs/train/v5m_custom2/weights/best.pt,cwd,0.0,val,0.50534,0.77136,14.2,,/home/ec2-user/aniket/work/yolo-kd/runs/detect/benchmarks/out/runs/baseline_s2/weights/best.pt
+kd_v5m,2,/home/ec2-user/aniket/work/yolov5/runs/train/v5m_custom2/weights/best.pt,cwd,2.0,val,0.50831,0.78422,21.2,0.070,/home/ec2-user/aniket/work/yolo-kd/runs/detect/benchmarks/out/runs/kd_v5m_s2/weights/best.pt
